@@ -1,0 +1,189 @@
+:root {
+  /* FAITH visual identity v1.3 and the public site's navigation surface. */
+  --faith-brand-navy: #071A34;
+  --faith-brand-teal: #59B8B3;
+  --faith-brand-cream: #F4ECDD;
+  --faith-nav-surface: #0A2737;
+  --faith-nav-text: #E0EEEB;
+  --faith-nav-muted: #AFCCC8;
+  --faith-nav-divider: rgb(224 238 235 / 20%);
+  --faith-navy: var(--faith-brand-navy);
+  --faith-navy-mid: #0D3446;
+  --faith-forest: #0E3E45;
+  --faith-forest-mid: #145A5A;
+  --faith-teal-ink: #145A5A;
+  --faith-teal-hover: #104746;
+  --faith-teal: var(--faith-brand-teal);
+  --faith-teal-soft: #E7F2EE;
+  --faith-cream: var(--faith-brand-cream);
+  --faith-paper: #FFFDF7;
+  --faith-card-warm: var(--faith-paper);
+  --faith-canvas: #F4F4F5;
+  --faith-canvas-tint: #EDF2EE;
+  --faith-ink: #142B3B;
+  --faith-ink-soft: #244352;
+  --faith-muted: #465B66;
+  --faith-mid: #86868B;
+  --faith-border: rgb(20 43 59 / 14%);
+  --faith-input-border: rgb(20 43 59 / 58%);
+  --faith-border-strong: #607780;
+  --faith-rail-bg: #FAFAFC;
+  --faith-rail-border: #E5E5EA;
+  --faith-rail-surface: rgb(0 0 0 / 4%);
+  --faith-rail-text: #1D1D1F;
+  --faith-rail-muted: #6E6E73;
+  --faith-logo-blue: #17417C;
+  --faith-logo-gold: #E7C688;
+  --faith-coral: #D94F3D;
+  --faith-amber: #C98212;
+  --faith-amber-soft: #FAF2E4;
+  --faith-mint-soft: #E9F5F2;
+  --faith-sky-soft: #EDF2FA;
+
+  --faith-workshop-forest: var(--faith-brand-navy);
+  --faith-workshop-muted: var(--faith-nav-text);
+  --faith-workshop-photo-color: var(--faith-navy-mid);
+  --faith-workshop-paper: var(--faith-paper);
+  --faith-workshop-ink: var(--faith-ink);
+  --faith-workshop-secondary: var(--faith-muted);
+  --faith-workshop-border: var(--faith-border);
+  --faith-workshop-selection: var(--faith-teal-soft);
+  --faith-workshop-action: var(--faith-teal-ink);
+  --faith-workshop-action-hover: var(--faith-teal-hover);
+  --faith-workshop-button-text: #FFFFFF;
+  --faith-workshop-code-bg: var(--faith-brand-navy);
+  --faith-workshop-code-ink: var(--faith-nav-text);
+
+  --faith-accent: var(--faith-brand-teal);
+  --faith-accent-hover: #76C9C2;
+  --faith-accent-soft: var(--faith-teal-soft);
+  --faith-accent-ink: var(--faith-brand-navy);
+
+  /* Icon strokes are measured in the 24-unit SVG viewBox. */
+  --faith-icon-stroke-regular: 1.75;
+  --faith-icon-stroke-semibold: 2;
+  --faith-icon-stroke-bold: 2.25;
+
+  /* Design System Spacing & Concentric Radius Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Apple Hairline Depth */
+  --faith-radius-card: 18px;
+  --faith-radius-lg: 22px;
+  --faith-radius-md: 12px;
+  --faith-radius-sm: 10px;
+  --faith-radius-xs: 6px;
+  --faith-radius-pill: 999px;
+  --faith-shadow-card: 0 1px 2px rgb(0 0 0 / 3%), 0 2px 10px rgb(0 0 0 / 2.5%);
+  --faith-shadow-hover: 0 6px 20px rgb(0 0 0 / 6%), 0 1px 3px rgb(0 0 0 / 3%);
+  --faith-shadow-float: 0 16px 36px rgb(0 0 0 / 12%);
+
+  /* Gradients */
+  --faith-gradient-depth: linear-gradient(120deg var(--faith-gradient-interpolation,), #071A34 0%, #0D3446 55%, #145A5A 100%);
+  --faith-gradient-forest: linear-gradient(125deg var(--faith-gradient-interpolation,), #072B2E 0%, #0C4043 58%, #145A5A 100%);
+  --faith-gradient-signal: linear-gradient(115deg var(--faith-gradient-interpolation,), #145A5A 0%, #1F7A77 52%, #59B8B3 100%);
+  --faith-gradient-paper: linear-gradient(145deg var(--faith-gradient-interpolation,), #FFFFFF 0%, #F4F9F8 100%);
+  --faith-gradient-gold: linear-gradient(135deg var(--faith-gradient-interpolation,), #F4DFB0 0%, #E7C688 50%, #C89D54 100%);
+
+  /* Semantic Aliases */
+  --faith-bg-page: var(--faith-canvas);
+  --faith-bg-dark: var(--faith-navy);
+  --faith-text-main: var(--faith-ink);
+  --faith-text-muted: var(--faith-muted);
+  --faith-text-on-dark: var(--faith-cream);
+  --faith-text-link: var(--faith-teal-ink);
+  --faith-action-fill: var(--faith-teal);
+  --faith-action-text: var(--faith-navy);
+  --faith-line: var(--faith-border);
+
+  /* Compatibility mapping for existing rules */
+  --cds-bg: var(--faith-paper);
+  --cds-ink: var(--faith-ink);
+  --cds-ink-soft: var(--faith-ink-soft);
+  --cds-body-muted: var(--faith-muted);
+  --cds-body-mid: var(--faith-mid);
+  --cds-border: var(--faith-border);
+  --cds-surface-tint: var(--faith-canvas-tint);
+  --cds-navy: var(--faith-navy);
+  --cds-navy-mid: var(--faith-navy-mid);
+  --cds-teal: var(--faith-teal-ink);
+  --cds-teal-dark: var(--faith-forest);
+  --cds-teal-hover: var(--faith-teal-hover);
+  --cds-teal-soft: var(--faith-teal-soft);
+  --cds-accent-teal: var(--faith-teal);
+  --cds-success: #1D7A52;
+  --cds-warning: #C85A17;
+  --cds-warning-soft: #FFF4E8;
+  --cds-error: #D63649;
+  --cds-border-radius-25: 999px;
+  --cds-border-radius-50: 12px;
+  --cds-border-radius-100: 16px;
+  --cds-border-radius-200: 24px;
+  --cds-border-radius-300: 28px;
+  --cds-border-radius-max: 999px;
+  --cds-shadow-overlay: var(--faith-shadow-float);
+
+  --faith-font-ar: "IBM Plex Sans Arabic", "IBM Plex Sans", Arial, sans-serif;
+  --faith-font-en: "IBM Plex Sans", "IBM Plex Sans Arabic", Arial, sans-serif;
+  --cds-font-family: var(--faith-font-ar);
+}
+
+/* The empty var() fallback retains the original interpolation when unsupported. */
+@supports (background-image: linear-gradient(90deg in oklch, #000, #fff)) {
+  :root { --faith-gradient-interpolation: in oklch; }
+}
+
+/* Equivalent sRGB values above keep the palette available on older browsers. */
+@supports (color: oklch(50% 0.1 180)) {
+  :root {
+    --faith-brand-navy: oklch(21.8625% 0.056916 256.7876);
+    --faith-brand-teal: oklch(72.3813% 0.090289 190.7593);
+    --faith-brand-cream: oklch(94.5306% 0.021705 83.2639);
+    --faith-nav-surface: oklch(25.9684% 0.045443 236.5652);
+    --faith-nav-text: oklch(93.7814% 0.015373 181.7668);
+    --faith-nav-muted: oklch(82.2623% 0.031602 186.4529);
+    --faith-navy-mid: oklch(30.7344% 0.053394 232.5072);
+
+    --faith-forest: oklch(33.6056% 0.050764 209.1196);
+    --faith-forest-mid: oklch(42.6749% 0.065859 194.9683);
+    --faith-teal-ink: oklch(42.6749% 0.065859 194.9683);
+    --faith-teal-hover: oklch(36.3325% 0.055079 193.2127);
+    --faith-teal-soft: oklch(95.1785% 0.012797 172.3612);
+
+    --faith-paper: oklch(99.3928% 0.008183 91.4805);
+    --faith-canvas: oklch(96.7434% 0.001326 286.3748);
+    --faith-canvas-tint: oklch(95.6244% 0.007492 151.8881);
+    --faith-ink: oklch(27.8371% 0.04155 240.8086);
+    --faith-ink-soft: oklch(36.5628% 0.044997 230.7144);
+    --faith-muted: oklch(45.8141% 0.031241 231.0994);
+    --faith-mid: oklch(62.166% 0.007424 286.1817);
+
+    --faith-border-strong: oklch(55.4132% 0.030336 223.6281);
+    --faith-rail-bg: oklch(98.5664% 0.00264 286.3511);
+    --faith-rail-border: oklch(92.3343% 0.006718 286.2673);
+    --faith-rail-text: oklch(23.1576% 0.003805 286.0988);
+    --faith-rail-muted: oklch(53.9901% 0.007695 286.1391);
+
+    --faith-logo-blue: oklch(38.0902% 0.110514 257.742);
+    --faith-logo-gold: oklch(84.0776% 0.087785 82.6981);
+    --faith-coral: oklch(61.1669% 0.176527 30.295);
+    --faith-amber: oklch(66.4767% 0.139662 70.1533);
+    --faith-amber-soft: oklch(96.3608% 0.020418 81.7821);
+    --faith-mint-soft: oklch(96.0353% 0.013281 179.4679);
+    --faith-sky-soft: oklch(95.9672% 0.011994 259.8227);
+    --faith-workshop-button-text: oklch(100% 0 0);
+    --faith-accent-hover: oklch(78.1118% 0.082001 188.6797);
+
+    --cds-success: oklch(51.6145% 0.106095 159.8183);
+    --cds-warning: oklch(59.6605% 0.157703 46.1139);
+    --cds-warning-soft: oklch(97.2507% 0.01983 69.9992);
+    --cds-error: oklch(58.2689% 0.19528 19.5915);
+  }
+}

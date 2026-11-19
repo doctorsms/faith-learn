@@ -1,0 +1,4 @@
+node_modules/
+.faith-learn-media/
+.env
+.env.*

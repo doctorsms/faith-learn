@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="base" x1="150" y1="0" x2="1370" y2="1050" gradientUnits="userSpaceOnUse"><stop stop-color="#1d343b"/><stop offset=".48" stop-color="#0c303a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="fold1" x1="1600" y1="280" x2="380" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#76aaa5" stop-opacity=".8"/><stop offset=".5" stop-color="#275461"/><stop offset="1" stop-color="#071a34"/></linearGradient>
+    <linearGradient id="fold2" x1="0" y1="630" x2="1000" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#287f80"/><stop offset=".5" stop-color="#145968"/><stop offset="1" stop-color="#071c32"/></linearGradient>
+    <linearGradient id="fold3" x1="1450" y1="230" x2="850" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#c5bc9b" stop-opacity=".54"/><stop offset=".5" stop-color="#587d78" stop-opacity=".2"/><stop offset="1" stop-color="#082432" stop-opacity=".6"/></linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="translate(1080 60) rotate(110) scale(650 1000)" gradientUnits="userSpaceOnUse"><stop stop-color="#e7debb" stop-opacity=".26"/><stop offset="1" stop-color="#e7debb" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#fold1)" d="M0 260c190-35 370 6 604 166 254 173 410 140 996-120v694H0z"/>
+  <path fill="url(#fold3)" d="M0 0h1600v275c-220 38-379 181-575 200C718 505 525 189 0 260z"/>
+  <path fill="url(#fold2)" d="M0 550c322-214 494-125 735 171 174 212 362 256 865 65v214H0z"/>
+  <path fill="url(#light)" d="M0 0h1600v1000H0z"/>
+  <path stroke="#b3d3c6" stroke-opacity=".04" d="M0 550c322-214 494-125 735 171 174 212 362 256 865 65"/>
+</svg>
